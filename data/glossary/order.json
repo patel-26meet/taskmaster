@@ -1,0 +1,35 @@
+{
+  "slug": "order",
+  "kind": "term",
+  "term": "order",
+  "aliases": [],
+  "names": [
+    {
+      "repo": "Backend/shop-api",
+      "name": "order"
+    },
+    {
+      "repo": "Frontend/shop-web",
+      "name": "purchase"
+    }
+  ],
+  "meaning": "A basket a customer has paid for. The web app calls it a purchase.",
+  "not": "Not a sort order.",
+  "examples": [
+    {
+      "say": "why is this order stuck",
+      "infer": "trace the paid basket through fulfilment"
+    }
+  ],
+  "detail": null,
+  "scope": [
+    "workspace"
+  ],
+  "related": [],
+  "sources": [],
+  "priority": 2,
+  "status": "active",
+  "createdAt": 1798416000000,
+  "updatedAt": 1798416000000,
+  "updatedBy": "example"
+}

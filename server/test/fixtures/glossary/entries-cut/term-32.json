@@ -1,0 +1,14 @@
+{
+  "slug": "term-32",
+  "term": "term 32",
+  "meaning": "Long meaning of the term 32. Long meaning of the term 32. Long meaning of the term 32. Long meaning of the term 32. Long meaning of the term 32. Long meaning of the term 32. Long meaning of the term 32. Long meaning of the term 32. Long meaning of the term 32. Long meaning of the term 32. ",
+  "priority": 2,
+  "kind": "term",
+  "scope": [
+    "workspace"
+  ],
+  "status": "active",
+  "createdAt": 1000,
+  "updatedAt": 1000,
+  "updatedBy": "fixture"
+}

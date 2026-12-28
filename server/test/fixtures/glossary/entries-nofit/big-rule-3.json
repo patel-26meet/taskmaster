@@ -1,0 +1,13 @@
+{
+  "slug": "big-rule-3",
+  "kind": "rule",
+  "term": "r3",
+  "meaning": "Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. Rule 3 says xxxxxxxxxxxxxxxxxxxx. ",
+  "scope": [
+    "*"
+  ],
+  "status": "active",
+  "createdAt": 1000,
+  "updatedAt": 1000,
+  "updatedBy": "fixture"
+}

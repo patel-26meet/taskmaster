@@ -1,0 +1,30 @@
+{
+  "id": "01K8M000000000000000000006",
+  "title": "Staging queue is paused",
+  "kind": "temp",
+  "when": {
+    "repos": [
+      "Backend"
+    ],
+    "moment": null
+  },
+  "body": "The staging queue is paused while the migration runs.",
+  "why": null,
+  "verify": null,
+  "tags": [
+    "staging",
+    "queue"
+  ],
+  "status": "active",
+  "createdBy": {
+    "sessionId": "s-fixture",
+    "repo": "Backend",
+    "agentType": null,
+    "model": null
+  },
+  "createdAt": 1789545600000,
+  "updatedAt": 1789632000000,
+  "lastConfirmedAt": 1789632000000,
+  "confirmations": [],
+  "history": []
+}

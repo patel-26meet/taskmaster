@@ -1,0 +1,214 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "@fontsource-variable/jetbrains-mono";
+
+/*
+ * The terminal look (Plan 6): dark only, JetBrains Mono everywhere, square corners, no shadows or gradients.
+ * Colour carries state: waiting amber, working blue, finished green, stale dim and dashed, red for errors alone.
+ * Motion: hover 120 ms, two loops (cursor blink, braille spinner); under prefers-reduced-motion nothing loops or slides.
+ */
+
+/*
+ * Custom variants, ejected from shadcn@4.22.1 (its tailwind.css) so that the CLI and its dependencies are not a dependency of the
+ * app: data-open, data-closed, data-horizontal and data-vertical, which the components in components/ui use. The rest of that file
+ * (its data-checked / unchecked / selected / disabled / active variants, its accordion keyframes, its no-scrollbar, scroll-fade and
+ * shimmer utilities) was left out: nothing here uses it.
+ */
+@custom-variant data-open {
+  &:where([data-state="open"]),
+  &:where([data-open]:not([data-open="false"])) {
+    @slot;
+  }
+}
+
+@custom-variant data-closed {
+  &:where([data-state="closed"]),
+  &:where([data-closed]:not([data-closed="false"])) {
+    @slot;
+  }
+}
+
+@custom-variant data-horizontal {
+  &:where([data-orientation="horizontal"]) {
+    @slot;
+  }
+}
+
+@custom-variant data-vertical {
+  &:where([data-orientation="vertical"]) {
+    @slot;
+  }
+}
+
+/* dark is the only theme, so `dark:` always applies */
+@custom-variant dark (&:where(*));
+
+:root {
+  color-scheme: dark;
+
+  --bg: #0a0c0a;
+  --panel: #0f120f;
+  --line: #1f2b1f;
+  --line-hi: #2f4a2f;
+  --fg: #d9e6d6;
+  --fg2: #a9bba6;
+  --dim: #6f8a73;
+  --green: #3dff7a;
+  --amber: #ffb000;
+  --blue: #5fb0ff;
+  --red: #ff5f5f;
+
+  --background: var(--bg);
+  --foreground: var(--fg);
+  --card: var(--panel);
+  --card-foreground: var(--fg);
+  --popover: var(--panel);
+  --popover-foreground: var(--fg);
+  --primary: var(--green);
+  --primary-foreground: var(--bg);
+  --secondary: var(--panel);
+  --secondary-foreground: var(--fg);
+  --muted: var(--panel);
+  --muted-foreground: var(--dim);
+  --accent: var(--panel);
+  --accent-foreground: var(--fg);
+  --destructive: var(--red);
+  --border: var(--line);
+  --input: var(--line);
+  --ring: var(--blue);
+
+  --state-waiting: var(--amber);
+  --state-working: var(--blue);
+  --state-idle: var(--fg2);
+  --state-stale: var(--dim);
+  --state-done: var(--dim);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-state-waiting: var(--state-waiting);
+  --color-state-working: var(--state-working);
+  --color-state-idle: var(--state-idle);
+  --color-state-stale: var(--state-stale);
+  --color-state-done: var(--state-done);
+
+  --color-term-bg: var(--bg);
+  --color-term-panel: var(--panel);
+  --color-term-line: var(--line);
+  --color-term-line-hi: var(--line-hi);
+  --color-term-fg: var(--fg);
+  --color-term-fg2: var(--fg2);
+  --color-term-dim: var(--dim);
+  --color-term-green: var(--green);
+  --color-term-amber: var(--amber);
+  --color-term-blue: var(--blue);
+  --color-term-red: var(--red);
+}
+
+@theme {
+  --font-sans: "JetBrains Mono Variable", ui-monospace, Menlo, monospace;
+  --font-heading: var(--font-sans);
+  --font-mono: "JetBrains Mono Variable", ui-monospace, Menlo, monospace;
+
+  --text-2xs: 0.71875rem;
+  --text-2xs--line-height: 1.55;
+  --text-xs: 0.78125rem;
+  --text-xs--line-height: 1.55;
+  --text-body: 0.8125rem;
+  --text-body--line-height: 1.55;
+  --text-sm: 0.875rem;
+  --text-sm--line-height: 1.55;
+  --text-base: 1rem;
+  --text-base--line-height: 1.55;
+
+  --breakpoint-wide: 87.5rem;
+  --breakpoint-ultra: 112.5rem;
+
+  --radius-sm: 0;
+  --radius-md: 0;
+  --radius-lg: 0;
+  --radius-xl: 0;
+
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --default-transition-duration: 120ms;
+  --default-transition-timing-function: var(--ease-out);
+
+  --animate-term-fade: term-fade 1.5s ease-out forwards;
+  @keyframes term-fade {
+    from {
+      border-color: var(--line-hi);
+    }
+    to {
+      border-color: var(--fade-to);
+    }
+  }
+
+  --animate-term-blink: term-blink 1.06s steps(1) infinite;
+  @keyframes term-blink {
+    50% {
+      opacity: 0;
+    }
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+    scrollbar-color: var(--line-hi) transparent;
+    scrollbar-width: thin;
+  }
+
+  body {
+    @apply bg-background font-sans text-foreground antialiased;
+    line-height: 1.55;
+    caret-color: var(--green);
+  }
+
+  input,
+  textarea {
+    caret-color: var(--green);
+  }
+
+  ::selection {
+    background: var(--green);
+    color: var(--bg);
+  }
+
+  /* blue, so a focus ring never reads as the green selection */
+  :focus-visible {
+    outline: 2px solid var(--blue);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  /* A drawer or a tooltip fades in place instead of sliding or growing: the fade still says that something opened. */
+  [data-slot="sheet-content"],
+  [data-slot="dialog-content"],
+  [data-slot="tooltip-content"] {
+    --tw-enter-translate-x: 0 !important;
+    --tw-enter-translate-y: 0 !important;
+    --tw-enter-scale: 1 !important;
+    --tw-exit-translate-x: 0 !important;
+    --tw-exit-translate-y: 0 !important;
+    --tw-exit-scale: 1 !important;
+  }
+}

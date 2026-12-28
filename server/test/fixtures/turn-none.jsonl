@@ -1,0 +1,2 @@
+{"type":"user","timestamp":"2026-10-30T09:00:01.000Z","origin":{"kind":"human"},"message":{"role":"user","content":"what is a replica?"}}
+{"type":"assistant","timestamp":"2026-10-30T09:00:02.000Z","message":{"model":"claude-opus-5","role":"assistant","content":[{"type":"text","text":"A copy of a worker."}]}}

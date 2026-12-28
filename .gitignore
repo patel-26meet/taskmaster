@@ -1,0 +1,15 @@
+node_modules
+dist
+data/ledger/
+data/sessions/
+data/statusline/
+data/inbox/
+data/dispatch/
+data/learn/
+data/autopilot/
+data/term-paste/
+data/terminals-closed.json
+.claude/
+.superpowers/
+__pycache__/
+*.tsbuildinfo

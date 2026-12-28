@@ -1,0 +1,21 @@
+{
+  "slug": "rule-evidence",
+  "kind": "rule",
+  "term": "evidence",
+  "aliases": [],
+  "names": [],
+  "meaning": "Check every change with a real run before saying it is done, and say what you ran.",
+  "not": null,
+  "examples": [],
+  "detail": null,
+  "scope": [
+    "*"
+  ],
+  "related": [],
+  "sources": [],
+  "priority": 0,
+  "status": "active",
+  "createdAt": 1798416000000,
+  "updatedAt": 1798416000000,
+  "updatedBy": "example"
+}

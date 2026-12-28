@@ -1,0 +1,21 @@
+{
+  "slug": "rule-branch",
+  "kind": "rule",
+  "term": "feature branch",
+  "aliases": [],
+  "names": [],
+  "meaning": "Never implement on main: create a feature branch before touching code.",
+  "not": null,
+  "examples": [],
+  "detail": null,
+  "scope": [
+    "*"
+  ],
+  "related": [],
+  "sources": [],
+  "priority": 0,
+  "status": "active",
+  "createdAt": 1798416000000,
+  "updatedAt": 1798416000000,
+  "updatedBy": "example"
+}

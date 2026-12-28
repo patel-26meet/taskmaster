@@ -1,0 +1,30 @@
+{
+  "id": "01K8M0000000000000000000A1",
+  "title": "A piped test command hides the failure",
+  "kind": "gotcha",
+  "when": {
+    "repos": [
+      "*"
+    ],
+    "moment": "before trusting a test run"
+  },
+  "body": "The exit code of `npm test | tail` is the exit code of tail. Set `pipefail`, or run the tests without a pipe.",
+  "why": "Example note: a failing suite looked green because its output was piped.",
+  "verify": "bash -c 'false | tail; echo $?' prints 0",
+  "tags": [
+    "tests",
+    "pipefail"
+  ],
+  "status": "active",
+  "createdBy": {
+    "sessionId": "example",
+    "repo": null,
+    "agentType": null,
+    "model": null
+  },
+  "createdAt": 1798416000000,
+  "updatedAt": 1798416000000,
+  "lastConfirmedAt": 1798416000000,
+  "confirmations": [],
+  "history": []
+}

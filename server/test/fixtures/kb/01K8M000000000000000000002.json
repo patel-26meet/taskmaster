@@ -1,0 +1,30 @@
+{
+  "id": "01K8M000000000000000000002",
+  "title": "Staging database resets every Sunday",
+  "kind": "fact",
+  "when": {
+    "repos": [
+      "Backend"
+    ],
+    "moment": null
+  },
+  "body": "The staging database is rebuilt from the seed dump each Sunday night.",
+  "why": null,
+  "verify": null,
+  "tags": [
+    "database",
+    "reset"
+  ],
+  "status": "active",
+  "createdBy": {
+    "sessionId": "s-fixture",
+    "repo": "Backend",
+    "agentType": null,
+    "model": null
+  },
+  "createdAt": 1798617600000,
+  "updatedAt": 1798617600000,
+  "lastConfirmedAt": 1798617600000,
+  "confirmations": [],
+  "history": []
+}

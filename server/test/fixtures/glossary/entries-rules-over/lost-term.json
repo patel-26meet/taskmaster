@@ -1,0 +1,14 @@
+{
+  "slug": "lost-term",
+  "priority": 2,
+  "term": "lost term",
+  "meaning": "Never shown.",
+  "kind": "term",
+  "scope": [
+    "workspace"
+  ],
+  "status": "active",
+  "createdAt": 1000,
+  "updatedAt": 1000,
+  "updatedBy": "fixture"
+}

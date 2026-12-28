@@ -1,0 +1,21 @@
+{
+  "slug": "rule-plain-answers",
+  "kind": "rule",
+  "term": "plain answers",
+  "aliases": [],
+  "names": [],
+  "meaning": "Answer in short plain English: the finding, then the evidence, then what it means.",
+  "not": null,
+  "examples": [],
+  "detail": null,
+  "scope": [
+    "*"
+  ],
+  "related": [],
+  "sources": [],
+  "priority": 0,
+  "status": "active",
+  "createdAt": 1798416000000,
+  "updatedAt": 1798416000000,
+  "updatedBy": "example"
+}

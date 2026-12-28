@@ -1,0 +1,730 @@
+{
+  "builtAt": 1800000000000,
+  "surface": [
+    {
+      "prompt": "deploying the lambda to dev",
+      "repo": "Backend/pipelines",
+      "expect": [
+        "01K8M000000000000000000001"
+      ]
+    },
+    {
+      "prompt": "fix the tests",
+      "repo": "Backend/pipelines",
+      "expect": []
+    },
+    {
+      "prompt": "lambda zip root handler",
+      "repo": "Backend/pipelines",
+      "expect": [
+        "01K8M000000000000000000001"
+      ]
+    },
+    {
+      "prompt": "which region flag for the deploy",
+      "repo": "Frontend/web",
+      "expect": [
+        "01K8M000000000000000000004"
+      ]
+    },
+    {
+      "prompt": "region",
+      "repo": null,
+      "expect": [
+        "01K8M000000000000000000004"
+      ]
+    },
+    {
+      "prompt": "staging database queue",
+      "repo": "Backend/pipelines",
+      "expect": [
+        "01K8M000000000000000000006",
+        "01K8M000000000000000000002"
+      ]
+    },
+    {
+      "prompt": "staging",
+      "repo": "Backend",
+      "expect": [
+        "01K8M000000000000000000006",
+        "01K8M000000000000000000002"
+      ]
+    },
+    {
+      "prompt": "pnpm",
+      "repo": "Backend",
+      "expect": []
+    },
+    {
+      "prompt": "Lambda, ZIP-ROOT!",
+      "repo": "Backend/pipelines",
+      "expect": [
+        "01K8M000000000000000000001"
+      ]
+    },
+    {
+      "note": "stopwords only",
+      "prompt": "what is it",
+      "repo": "Backend",
+      "expect": []
+    },
+    {
+      "note": "stopwords only",
+      "prompt": "look at this",
+      "repo": "Backend/pipelines",
+      "expect": []
+    },
+    {
+      "note": "stopwords only",
+      "prompt": "must we do this after that",
+      "repo": "Backend/pipelines",
+      "expect": []
+    },
+    {
+      "note": "two-letter stopwords",
+      "prompt": "is it at to in of on",
+      "repo": "Backend",
+      "expect": []
+    },
+    {
+      "note": "tie on score: lastConfirmedAt desc",
+      "prompt": "cache",
+      "repo": "x",
+      "expect": [
+        "A1",
+        "A2"
+      ],
+      "index": {
+        "v": 1,
+        "builtAt": 1800000000000,
+        "notes": [
+          {
+            "id": "A2",
+            "title": "cache flush",
+            "tags": [],
+            "repos": [
+              "*"
+            ],
+            "kind": "fact",
+            "status": "active",
+            "lastConfirmedAt": 100
+          },
+          {
+            "id": "A1",
+            "title": "cache warmup",
+            "tags": [],
+            "repos": [
+              "*"
+            ],
+            "kind": "fact",
+            "status": "active",
+            "lastConfirmedAt": 200
+          }
+        ]
+      }
+    },
+    {
+      "note": "tie on score and lastConfirmedAt: id desc",
+      "prompt": "cache",
+      "repo": "x",
+      "expect": [
+        "B2",
+        "B1"
+      ],
+      "index": {
+        "v": 1,
+        "builtAt": 1800000000000,
+        "notes": [
+          {
+            "id": "B1",
+            "title": "cache warmup",
+            "tags": [],
+            "repos": [
+              "*"
+            ],
+            "kind": "fact",
+            "status": "active",
+            "lastConfirmedAt": 100
+          },
+          {
+            "id": "B2",
+            "title": "cache flush",
+            "tags": [],
+            "repos": [
+              "*"
+            ],
+            "kind": "fact",
+            "status": "active",
+            "lastConfirmedAt": 100
+          }
+        ]
+      }
+    },
+    {
+      "note": "more than 3 hits: cut to 3",
+      "prompt": "index",
+      "repo": "x",
+      "expect": [
+        "E5",
+        "E4",
+        "E3"
+      ],
+      "index": {
+        "v": 1,
+        "builtAt": 1800000000000,
+        "notes": [
+          {
+            "id": "E1",
+            "title": "index aa",
+            "tags": [],
+            "repos": [
+              "*"
+            ],
+            "kind": "fact",
+            "status": "active",
+            "lastConfirmedAt": 100
+          },
+          {
+            "id": "E2",
+            "title": "index bb",
+            "tags": [],
+            "repos": [
+              "*"
+            ],
+            "kind": "fact",
+            "status": "active",
+            "lastConfirmedAt": 200
+          },
+          {
+            "id": "E3",
+            "title": "index cc",
+            "tags": [],
+            "repos": [
+              "*"
+            ],
+            "kind": "fact",
+            "status": "active",
+            "lastConfirmedAt": 300
+          },
+          {
+            "id": "E4",
+            "title": "index dd",
+            "tags": [],
+            "repos": [
+              "*"
+            ],
+            "kind": "fact",
+            "status": "active",
+            "lastConfirmedAt": 400
+          },
+          {
+            "id": "E5",
+            "title": "index ee",
+            "tags": [],
+            "repos": [
+              "*"
+            ],
+            "kind": "fact",
+            "status": "active",
+            "lastConfirmedAt": 500
+          }
+        ]
+      }
+    },
+    {
+      "note": "title hit (3) beats tag hit (2)",
+      "prompt": "queue",
+      "repo": "x",
+      "expect": [
+        "T1",
+        "G1"
+      ],
+      "index": {
+        "v": 1,
+        "builtAt": 1800000000000,
+        "notes": [
+          {
+            "id": "G1",
+            "title": "tasks",
+            "tags": [
+              "queue"
+            ],
+            "repos": [
+              "*"
+            ],
+            "kind": "fact",
+            "status": "active",
+            "lastConfirmedAt": 900
+          },
+          {
+            "id": "T1",
+            "title": "queue tasks",
+            "tags": [],
+            "repos": [
+              "*"
+            ],
+            "kind": "fact",
+            "status": "active",
+            "lastConfirmedAt": 100
+          }
+        ]
+      }
+    },
+    {
+      "note": "only active notes",
+      "prompt": "queue",
+      "repo": "x",
+      "expect": [
+        "T1"
+      ],
+      "index": {
+        "v": 1,
+        "builtAt": 1800000000000,
+        "notes": [
+          {
+            "id": "T1",
+            "title": "queue",
+            "tags": [],
+            "repos": [
+              "*"
+            ],
+            "kind": "fact",
+            "status": "active",
+            "lastConfirmedAt": 1
+          },
+          {
+            "id": "R1",
+            "title": "queue",
+            "tags": [],
+            "repos": [
+              "*"
+            ],
+            "kind": "fact",
+            "status": "retired",
+            "lastConfirmedAt": 1000
+          },
+          {
+            "id": "P1",
+            "title": "queue",
+            "tags": [],
+            "repos": [
+              "*"
+            ],
+            "kind": "fact",
+            "status": "promoted",
+            "lastConfirmedAt": 1000
+          }
+        ]
+      }
+    },
+    {
+      "note": "workspace note, outside (null)",
+      "prompt": "monorepo",
+      "repo": null,
+      "expect": [],
+      "index": {
+        "v": 1,
+        "builtAt": 1800000000000,
+        "notes": [
+          {
+            "id": "W1",
+            "title": "monorepo layout",
+            "tags": [],
+            "repos": [
+              "workspace"
+            ],
+            "kind": "fact",
+            "status": "active",
+            "lastConfirmedAt": 1000
+          }
+        ]
+      }
+    },
+    {
+      "note": "workspace note, root",
+      "prompt": "monorepo",
+      "repo": ".",
+      "expect": [
+        "W1"
+      ],
+      "index": {
+        "v": 1,
+        "builtAt": 1800000000000,
+        "notes": [
+          {
+            "id": "W1",
+            "title": "monorepo layout",
+            "tags": [],
+            "repos": [
+              "workspace"
+            ],
+            "kind": "fact",
+            "status": "active",
+            "lastConfirmedAt": 1000
+          }
+        ]
+      }
+    },
+    {
+      "note": "workspace note, a repo",
+      "prompt": "monorepo",
+      "repo": "Backend/x",
+      "expect": [
+        "W1"
+      ],
+      "index": {
+        "v": 1,
+        "builtAt": 1800000000000,
+        "notes": [
+          {
+            "id": "W1",
+            "title": "monorepo layout",
+            "tags": [],
+            "repos": [
+              "workspace"
+            ],
+            "kind": "fact",
+            "status": "active",
+            "lastConfirmedAt": 1000
+          }
+        ]
+      }
+    },
+    {
+      "note": "boundary negative: Back is not a prefix of Backend/x",
+      "prompt": "layout",
+      "repo": "Backend/x",
+      "expect": [],
+      "index": {
+        "v": 1,
+        "builtAt": 1800000000000,
+        "notes": [
+          {
+            "id": "W1",
+            "title": "layout",
+            "tags": [],
+            "repos": [
+              "Back"
+            ],
+            "kind": "fact",
+            "status": "active",
+            "lastConfirmedAt": 1000
+          }
+        ]
+      }
+    },
+    {
+      "note": "boundary positive",
+      "prompt": "layout",
+      "repo": "Backend/x",
+      "expect": [
+        "W1"
+      ],
+      "index": {
+        "v": 1,
+        "builtAt": 1800000000000,
+        "notes": [
+          {
+            "id": "W1",
+            "title": "layout",
+            "tags": [],
+            "repos": [
+              "Backend"
+            ],
+            "kind": "fact",
+            "status": "active",
+            "lastConfirmedAt": 1000
+          }
+        ]
+      }
+    },
+    {
+      "note": "equal repo",
+      "prompt": "layout",
+      "repo": "Backend",
+      "expect": [
+        "W1"
+      ],
+      "index": {
+        "v": 1,
+        "builtAt": 1800000000000,
+        "notes": [
+          {
+            "id": "W1",
+            "title": "layout",
+            "tags": [],
+            "repos": [
+              "Backend"
+            ],
+            "kind": "fact",
+            "status": "active",
+            "lastConfirmedAt": 1000
+          }
+        ]
+      }
+    },
+    {
+      "note": "repo item never matches null",
+      "prompt": "layout",
+      "repo": null,
+      "expect": [],
+      "index": {
+        "v": 1,
+        "builtAt": 1800000000000,
+        "notes": [
+          {
+            "id": "W1",
+            "title": "layout",
+            "tags": [],
+            "repos": [
+              "Backend"
+            ],
+            "kind": "fact",
+            "status": "active",
+            "lastConfirmedAt": 1000
+          }
+        ]
+      }
+    },
+    {
+      "note": "query word against a split tag",
+      "prompt": "root",
+      "repo": "x",
+      "expect": [
+        "Z1"
+      ],
+      "index": {
+        "v": 1,
+        "builtAt": 1800000000000,
+        "notes": [
+          {
+            "id": "Z1",
+            "title": "zipper",
+            "tags": [
+              "zip-root"
+            ],
+            "repos": [
+              "*"
+            ],
+            "kind": "fact",
+            "status": "active",
+            "lastConfirmedAt": 1000
+          }
+        ]
+      }
+    },
+    {
+      "note": "underscore query against a hyphen tag",
+      "prompt": "zip_root",
+      "repo": "x",
+      "expect": [
+        "Z1"
+      ],
+      "index": {
+        "v": 1,
+        "builtAt": 1800000000000,
+        "notes": [
+          {
+            "id": "Z1",
+            "title": "zipper",
+            "tags": [
+              "zip-root"
+            ],
+            "repos": [
+              "*"
+            ],
+            "kind": "fact",
+            "status": "active",
+            "lastConfirmedAt": 1000
+          }
+        ]
+      }
+    },
+    {
+      "note": "hyphen query against an underscore title",
+      "prompt": "retry-count",
+      "repo": "x",
+      "expect": [
+        "Z1"
+      ],
+      "index": {
+        "v": 1,
+        "builtAt": 1800000000000,
+        "notes": [
+          {
+            "id": "Z1",
+            "title": "retry_count limit",
+            "tags": [],
+            "repos": [
+              "*"
+            ],
+            "kind": "fact",
+            "status": "active",
+            "lastConfirmedAt": 1000
+          }
+        ]
+      }
+    },
+    {
+      "note": "part of two characters with a digit",
+      "prompt": "v2",
+      "repo": "x",
+      "expect": [
+        "Z1"
+      ],
+      "index": {
+        "v": 1,
+        "builtAt": 1800000000000,
+        "notes": [
+          {
+            "id": "Z1",
+            "title": "api_v2 gateway",
+            "tags": [],
+            "repos": [
+              "*"
+            ],
+            "kind": "fact",
+            "status": "active",
+            "lastConfirmedAt": 1000
+          }
+        ]
+      }
+    },
+    {
+      "note": "digits, case and punctuation",
+      "prompt": "S3_Bucket!",
+      "repo": "x",
+      "expect": [
+        "Z1"
+      ],
+      "index": {
+        "v": 1,
+        "builtAt": 1800000000000,
+        "notes": [
+          {
+            "id": "Z1",
+            "title": "s3 bucket policy",
+            "tags": [],
+            "repos": [
+              "*"
+            ],
+            "kind": "fact",
+            "status": "active",
+            "lastConfirmedAt": 1000
+          }
+        ]
+      }
+    },
+    {
+      "note": "one-character tokens dropped, ec2 kept",
+      "prompt": "ec2 x 7",
+      "repo": "x",
+      "expect": [
+        "Z1"
+      ],
+      "index": {
+        "v": 1,
+        "builtAt": 1800000000000,
+        "notes": [
+          {
+            "id": "Z1",
+            "title": "ec2 sizing",
+            "tags": [],
+            "repos": [
+              "*"
+            ],
+            "kind": "fact",
+            "status": "active",
+            "lastConfirmedAt": 1000
+          }
+        ]
+      }
+    },
+    {
+      "note": "parts under two characters dropped",
+      "prompt": "a_b",
+      "repo": "x",
+      "expect": [],
+      "index": {
+        "v": 1,
+        "builtAt": 1800000000000,
+        "notes": [
+          {
+            "id": "Z1",
+            "title": "a b",
+            "tags": [],
+            "repos": [
+              "*"
+            ],
+            "kind": "fact",
+            "status": "active",
+            "lastConfirmedAt": 1000
+          }
+        ]
+      }
+    },
+    {
+      "note": "workspace note, absolute repo is outside",
+      "prompt": "monorepo",
+      "repo": "/tmp/x",
+      "expect": [],
+      "index": {
+        "v": 1,
+        "builtAt": 1800000000000,
+        "notes": [
+          {
+            "id": "W1",
+            "title": "monorepo layout",
+            "tags": [],
+            "repos": [
+              "workspace"
+            ],
+            "kind": "fact",
+            "status": "active",
+            "lastConfirmedAt": 1000
+          }
+        ]
+      }
+    }
+  ],
+  "kbHint": [
+    {
+      "repo": "Backend/pipelines",
+      "without": [],
+      "expect": "4 notes apply to Backend/pipelines (1 flagged stale). Search: node /Users/meet/workspace/meet-taskmaster/server/bin/taskmaster.js kb search <words>\nLatest: Staging queue is paused; Always pass the region flag; Staging database resets every Sunday",
+      "now": 1800000000000
+    },
+    {
+      "repo": "Frontend/web",
+      "without": [],
+      "expect": "2 notes apply to Frontend/web (0 flagged stale). Search: node /Users/meet/workspace/meet-taskmaster/server/bin/taskmaster.js kb search <words>\nLatest: Always pass the region flag; Use pnpm for web bundling",
+      "now": 1800000000000
+    },
+    {
+      "repo": ".",
+      "without": [],
+      "expect": "1 notes apply to the workspace root (0 flagged stale). Search: node /Users/meet/workspace/meet-taskmaster/server/bin/taskmaster.js kb search <words>\nLatest: Always pass the region flag",
+      "now": 1800000000000
+    },
+    {
+      "repo": null,
+      "without": [],
+      "expect": "1 notes apply to sessions outside the workspace (0 flagged stale). Search: node /Users/meet/workspace/meet-taskmaster/server/bin/taskmaster.js kb search <words>\nLatest: Always pass the region flag",
+      "now": 1800000000000
+    },
+    {
+      "repo": null,
+      "without": [
+        "01K8M000000000000000000004"
+      ],
+      "expect": "0 notes apply to sessions outside the workspace (0 flagged stale). Search: node /Users/meet/workspace/meet-taskmaster/server/bin/taskmaster.js kb search <words>\nNo notes yet for this repo.",
+      "now": 1800000000000
+    },
+    {
+      "repo": "Backend/pipelines",
+      "without": [],
+      "now": 1803888000000,
+      "expect": "4 notes apply to Backend/pipelines (3 flagged stale). Search: node /Users/meet/workspace/meet-taskmaster/server/bin/taskmaster.js kb search <words>\nLatest: Staging queue is paused; Always pass the region flag; Staging database resets every Sunday"
+    }
+  ]
+}

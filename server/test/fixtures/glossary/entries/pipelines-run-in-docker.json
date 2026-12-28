@@ -1,0 +1,13 @@
+{
+  "slug": "pipelines-run-in-docker",
+  "kind": "rule",
+  "term": "Pipelines run in Docker",
+  "meaning": "Backend pipelines run in Docker; never run them on the host.",
+  "scope": [
+    "Backend/pipelines"
+  ],
+  "status": "active",
+  "createdAt": 1000,
+  "updatedAt": 1000,
+  "updatedBy": "fixture"
+}

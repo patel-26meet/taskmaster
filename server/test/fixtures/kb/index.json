@@ -1,0 +1,91 @@
+{
+  "v": 1,
+  "builtAt": 1800000000000,
+  "notes": [
+    {
+      "id": "01K8M000000000000000000001",
+      "title": "Lambda zip must have the handler at the zip root",
+      "tags": [
+        "zip-root",
+        "handler",
+        "deploy"
+      ],
+      "repos": [
+        "Backend/pipelines"
+      ],
+      "kind": "gotcha",
+      "status": "active",
+      "lastConfirmedAt": 1798444800000
+    },
+    {
+      "id": "01K8M000000000000000000002",
+      "title": "Staging database resets every Sunday",
+      "tags": [
+        "database",
+        "reset"
+      ],
+      "repos": [
+        "Backend"
+      ],
+      "kind": "fact",
+      "status": "active",
+      "lastConfirmedAt": 1798617600000
+    },
+    {
+      "id": "01K8M000000000000000000003",
+      "title": "Use pnpm for web bundling",
+      "tags": [
+        "pnpm",
+        "bundler"
+      ],
+      "repos": [
+        "Frontend/web"
+      ],
+      "kind": "decision",
+      "status": "active",
+      "lastConfirmedAt": 1798790400000
+    },
+    {
+      "id": "01K8M000000000000000000004",
+      "title": "Always pass the region flag",
+      "tags": [
+        "region",
+        "cloud"
+      ],
+      "repos": [
+        "*"
+      ],
+      "kind": "gotcha",
+      "status": "active",
+      "lastConfirmedAt": 1798963200000
+    },
+    {
+      "id": "01K8M000000000000000000005",
+      "title": "Old lambda layer path",
+      "tags": [
+        "lambda",
+        "layer"
+      ],
+      "repos": [
+        "Backend/pipelines"
+      ],
+      "kind": "gotcha",
+      "status": "retired",
+      "lastConfirmedAt": 1799136000000
+    },
+    {
+      "id": "01K8M000000000000000000006",
+      "title": "Staging queue is paused",
+      "tags": [
+        "staging",
+        "queue"
+      ],
+      "repos": [
+        "Backend"
+      ],
+      "kind": "temp",
+      "status": "active",
+      "lastConfirmedAt": 1789632000000
+    }
+  ]
+}

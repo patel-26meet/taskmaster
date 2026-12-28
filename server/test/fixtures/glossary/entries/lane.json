@@ -1,0 +1,31 @@
+{
+  "slug": "lane",
+  "term": "lane",
+  "aliases": [
+    "route"
+  ],
+  "names": [
+    {
+      "repo": "Backend",
+      "name": "lane"
+    },
+    {
+      "repo": "Backend/pipelines",
+      "name": "track"
+    },
+    {
+      "repo": "Frontend/web",
+      "name": "rail"
+    }
+  ],
+  "meaning": "A path work travels along.",
+  "kind": "term",
+  "scope": [
+    "workspace"
+  ],
+  "status": "active",
+  "createdAt": 1000,
+  "updatedAt": 1000,
+  "updatedBy": "fixture",
+  "priority": 2
+}

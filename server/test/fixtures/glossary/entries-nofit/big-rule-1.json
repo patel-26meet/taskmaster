@@ -1,0 +1,13 @@
+{
+  "slug": "big-rule-1",
+  "kind": "rule",
+  "term": "r1",
+  "meaning": "Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. Rule 1 says xxxxxxxxxxxxxxxxxxxx. ",
+  "scope": [
+    "*"
+  ],
+  "status": "active",
+  "createdAt": 1000,
+  "updatedAt": 1000,
+  "updatedBy": "fixture"
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "replica",
+  "term": "replica",
+  "aliases": [
+    "replicas"
+  ],
+  "meaning": "One parallel copy of a worker.",
+  "scope": [
+    "workspace"
+  ],
+  "kind": "term",
+  "status": "active",
+  "createdAt": 1000,
+  "updatedAt": 1000,
+  "updatedBy": "fixture"
+}

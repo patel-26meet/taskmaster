@@ -1,0 +1,26 @@
+{
+  "slug": "hold",
+  "kind": "term",
+  "term": "hold",
+  "aliases": [],
+  "names": [],
+  "meaning": "An order stopped before shipping until a person releases it.",
+  "not": "Not a database lock.",
+  "examples": [
+    {
+      "say": "put it on hold",
+      "infer": "set the order status to HELD, do not cancel it"
+    }
+  ],
+  "detail": null,
+  "scope": [
+    "workspace"
+  ],
+  "related": [],
+  "sources": [],
+  "priority": 1,
+  "status": "active",
+  "createdAt": 1798416000000,
+  "updatedAt": 1798416000000,
+  "updatedBy": "example"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "01K8M000000000000000000003",
+  "title": "Use pnpm for web bundling",
+  "kind": "decision",
+  "when": {
+    "repos": [
+      "Frontend/web"
+    ],
+    "moment": null
+  },
+  "body": "The web app bundles with pnpm; npm lockfiles are ignored.",
+  "why": null,
+  "verify": null,
+  "tags": [
+    "pnpm",
+    "bundler"
+  ],
+  "status": "active",
+  "createdBy": {
+    "sessionId": "s-fixture",
+    "repo": "Frontend/web",
+    "agentType": null,
+    "model": null
+  },
+  "createdAt": 1798790400000,
+  "updatedAt": 1798790400000,
+  "lastConfirmedAt": 1798790400000,
+  "confirmations": [],
+  "history": []
+}

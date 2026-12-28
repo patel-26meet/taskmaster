@@ -1,0 +1,114 @@
+[
+  {
+    "file": "expected-root.txt",
+    "repo": ".",
+    "kb": null,
+    "entries": "entries",
+    "overCap": false
+  },
+  {
+    "file": "expected-Backend__pipelines.txt",
+    "repo": "Backend/pipelines",
+    "kb": null,
+    "entries": "entries",
+    "overCap": false
+  },
+  {
+    "file": "expected-Backend__pipelines__globe-custom-pipeline.txt",
+    "repo": "Backend/pipelines/globe-custom-pipeline",
+    "kb": null,
+    "entries": "entries",
+    "overCap": false
+  },
+  {
+    "file": "expected-Backend__pipelines__x.txt",
+    "repo": "Backend/pipelines/x",
+    "kb": null,
+    "entries": "entries",
+    "overCap": false
+  },
+  {
+    "file": "expected-Frontend__web.txt",
+    "repo": "Frontend/web",
+    "kb": null,
+    "entries": "entries",
+    "overCap": false
+  },
+  {
+    "file": "expected-tools.txt",
+    "repo": "tools",
+    "kb": null,
+    "entries": "entries",
+    "overCap": false
+  },
+  {
+    "file": "expected-tools-kb.txt",
+    "repo": "tools",
+    "kb": "2 notes may apply here; search with `taskmaster kb search`.\nTitles: deploy gotcha, replica count.",
+    "entries": "entries",
+    "overCap": false
+  },
+  {
+    "file": "expected-tools-kb-newlines.txt",
+    "repo": "tools",
+    "kb": "One line.\n\n\n",
+    "entries": "entries",
+    "overCap": false
+  },
+  {
+    "file": "outside.txt",
+    "repo": null,
+    "kb": null,
+    "entries": "entries",
+    "overCap": false
+  },
+  {
+    "file": "outside.txt",
+    "repo": null,
+    "kb": " \n\t\n",
+    "entries": "entries",
+    "overCap": false
+  },
+  {
+    "file": "expected-empty-kb-only.txt",
+    "repo": ".",
+    "kb": "Only a hint.\n",
+    "entries": null,
+    "overCap": false
+  },
+  {
+    "file": "expected-empty.txt",
+    "repo": ".",
+    "kb": null,
+    "entries": null,
+    "overCap": false
+  },
+  {
+    "file": "expected-cut.txt",
+    "repo": ".",
+    "kb": null,
+    "entries": "entries-cut",
+    "overCap": true
+  },
+  {
+    "file": "expected-cut-kb.txt",
+    "repo": ".",
+    "kb": "A kb hint that stays after the Terms section.\nSecond line.",
+    "entries": "entries-cut",
+    "overCap": true
+  },
+  {
+    "file": "expected-nofit.txt",
+    "repo": ".",
+    "kb": null,
+    "entries": "entries-nofit",
+    "overCap": true
+  },
+  {
+    "file": "expected-rules-over.txt",
+    "repo": ".",
+    "kb": null,
+    "entries": "entries-rules-over",
+    "overCap": true
+  }
+]

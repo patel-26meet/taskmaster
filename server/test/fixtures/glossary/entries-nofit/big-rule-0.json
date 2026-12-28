@@ -1,0 +1,13 @@
+{
+  "slug": "big-rule-0",
+  "kind": "rule",
+  "term": "r0",
+  "meaning": "Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. Rule 0 says xxxxxxxxxxxxxxxxxxxx. zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz",
+  "scope": [
+    "*"
+  ],
+  "status": "active",
+  "createdAt": 1000,
+  "updatedAt": 1000,
+  "updatedBy": "fixture"
+}

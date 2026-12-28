@@ -1,0 +1,26 @@
+{
+  "slug": "branches",
+  "kind": "term",
+  "term": "prod branches",
+  "aliases": [],
+  "names": [],
+  "meaning": "The branch each repo deploys from: main in every repo, unless listed here.",
+  "not": "Not the branch you build on.",
+  "examples": [
+    {
+      "say": "open the PR",
+      "infer": "target main"
+    }
+  ],
+  "detail": null,
+  "scope": [
+    "workspace"
+  ],
+  "related": [],
+  "sources": [],
+  "priority": 1,
+  "status": "active",
+  "createdAt": 1798416000000,
+  "updatedAt": 1798416000000,
+  "updatedBy": "example"
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "a-term",
+  "term": "a term",
+  "meaning": "Does not fit.",
+  "kind": "term",
+  "scope": [
+    "workspace"
+  ],
+  "status": "active",
+  "createdAt": 1000,
+  "updatedAt": 1000,
+  "updatedBy": "fixture",
+  "priority": 2
+}

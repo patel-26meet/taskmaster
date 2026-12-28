@@ -1,0 +1,25 @@
+{
+  "slug": "qc",
+  "term": "QC",
+  "meaning": "Quality check of a delivered batch.",
+  "priority": 5,
+  "examples": [
+    {
+      "say": "run QC on the batch",
+      "infer": "start the quality check job for that batch"
+    },
+    {
+      "say": "QC it",
+      "infer": "ignored second example"
+    }
+  ],
+  "detail": "The long story of QC.",
+  "scope": [
+    "workspace"
+  ],
+  "kind": "term",
+  "status": "active",
+  "createdAt": 1000,
+  "updatedAt": 1000,
+  "updatedBy": "fixture"
+}

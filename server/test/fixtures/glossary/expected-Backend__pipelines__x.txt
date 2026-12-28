@@ -1,0 +1,16 @@
+# Meet's vocabulary (taskmaster glossary, 10 entries for Backend/pipelines/x)
+Meet owns these. Use the words as defined; propose a new one with `node /Users/meet/workspace/meet-taskmaster/server/bin/taskmaster.js vocab propose`.
+
+## Standing rules
+- Backend pipelines run in Docker; never run them on the host.
+- Never guess a path or a command; look it up or ask Meet.
+
+## Terms
+- **QC**: Quality check of a delivered batch. e.g. "run QC on the batch" → start the quality check job for that batch (more: taskmaster vocab get qc)
+- **checkpoint** = guard in Frontend/web: A step that blocks a release until it passes.
+- **globe**: The Globe customer pipeline.
+- **lane** = track in Backend/pipelines, = rail in Frontend/web (route): A path work travels along.
+- **club-together** (club together, clubbing): Merge small tasks into one request. Not: a git merge e.g. "club these three" → merge the three tasks into one request
+- **🎉 launch**: A release day 🎉 for a customer.
+- **padded**: A padded entry.
+- **taskmaster**: The local board for Claude Code sessions.

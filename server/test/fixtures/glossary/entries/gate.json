@@ -1,0 +1,24 @@
+{
+  "slug": "gate",
+  "term": "gate",
+  "names": [
+    {
+      "repo": "Backend/pipelines",
+      "name": "checkpoint"
+    },
+    {
+      "repo": "Frontend/web",
+      "name": "guard"
+    }
+  ],
+  "meaning": "A step that blocks a release until it passes.",
+  "scope": [
+    "workspace"
+  ],
+  "kind": "term",
+  "status": "active",
+  "createdAt": 1000,
+  "updatedAt": 1000,
+  "updatedBy": "fixture",
+  "priority": 2
+}

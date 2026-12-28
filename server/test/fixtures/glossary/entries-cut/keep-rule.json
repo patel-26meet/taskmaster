@@ -1,0 +1,13 @@
+{
+  "slug": "keep-rule",
+  "kind": "rule",
+  "term": "keep",
+  "meaning": "Always keep rules.",
+  "scope": [
+    "*"
+  ],
+  "status": "active",
+  "createdAt": 1000,
+  "updatedAt": 1000,
+  "updatedBy": "fixture"
+}

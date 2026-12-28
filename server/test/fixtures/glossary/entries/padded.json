@@ -1,0 +1,14 @@
+{
+  "slug": "padded",
+  "priority": 2,
+  "term": "  padded  ",
+  "meaning": "  A padded entry.  ",
+  "kind": "term",
+  "scope": [
+    "workspace"
+  ],
+  "status": "active",
+  "createdAt": 1000,
+  "updatedAt": 1000,
+  "updatedBy": "fixture"
+}

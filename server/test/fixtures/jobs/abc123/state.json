@@ -1,0 +1,11 @@
+{
+  "state": "done",
+  "detail": "Login test fixed, suite green",
+  "output": {
+    "result": "Fixed the flaky login test.\nThe fixture set the cookie after the redirect, so the assertion raced it."
+  },
+  "name": "Fix flaky login test",
+  "sessionId": "b7d91e60-2a4c-4f08-8e13-5c6a9d02f7b1",
+  "cwd": "/Users/meet/workspace/demo-app",
+  "updatedAt": "2026-09-24T08:35:00.123Z"
+}

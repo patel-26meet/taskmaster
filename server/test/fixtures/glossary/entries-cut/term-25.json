@@ -1,0 +1,14 @@
+{
+  "slug": "term-25",
+  "term": "term 25",
+  "meaning": "Long meaning of the term 25. Long meaning of the term 25. Long meaning of the term 25. Long meaning of the term 25. Long meaning of the term 25. Long meaning of the term 25. Long meaning of the term 25. Long meaning of the term 25. Long meaning of the term 25. Long meaning of the term 25. ",
+  "priority": 2,
+  "kind": "term",
+  "scope": [
+    "workspace"
+  ],
+  "status": "active",
+  "createdAt": 1000,
+  "updatedAt": 1000,
+  "updatedBy": "fixture"
+}

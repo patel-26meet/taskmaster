@@ -1,0 +1,8 @@
+# Meet's vocabulary (taskmaster glossary, 2 entries for sessions outside the workspace)
+Meet owns these. Use the words as defined; propose a new one with `node /Users/meet/workspace/meet-taskmaster/server/bin/taskmaster.js vocab propose`.
+
+## Standing rules
+- Never guess a path or a command; look it up or ask Meet.
+
+## Terms
+- **taskmaster**: The local board for Claude Code sessions.

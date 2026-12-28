@@ -1,0 +1,13 @@
+{
+  "slug": "taskmaster",
+  "term": "taskmaster",
+  "meaning": "The local board for Claude Code sessions.",
+  "scope": [
+    "*"
+  ],
+  "kind": "term",
+  "status": "active",
+  "createdAt": 1000,
+  "updatedAt": 1000,
+  "updatedBy": "fixture"
+}

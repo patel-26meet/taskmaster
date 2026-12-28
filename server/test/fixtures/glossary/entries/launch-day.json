@@ -1,0 +1,14 @@
+{
+  "slug": "launch-day",
+  "term": "🎉 launch",
+  "meaning": "A release day 🎉 for a customer.",
+  "kind": "term",
+  "scope": [
+    "workspace"
+  ],
+  "status": "active",
+  "createdAt": 1000,
+  "updatedAt": 1000,
+  "updatedBy": "fixture",
+  "priority": 2
+}

@@ -1,0 +1,31 @@
+{
+  "id": "01K8M000000000000000000001",
+  "title": "Lambda zip must have the handler at the zip root",
+  "kind": "gotcha",
+  "when": {
+    "repos": [
+      "Backend/pipelines"
+    ],
+    "moment": null
+  },
+  "body": "Zip the contents of the build folder, not the folder itself, or the handler is not found.",
+  "why": "Zipping the folder nests the handler one level down and the deploy fails at import time.",
+  "verify": "unzip -l function.zip | head",
+  "tags": [
+    "zip-root",
+    "handler",
+    "deploy"
+  ],
+  "status": "active",
+  "createdBy": {
+    "sessionId": "s-fixture",
+    "repo": "Backend/pipelines",
+    "agentType": null,
+    "model": null
+  },
+  "createdAt": 1798444800000,
+  "updatedAt": 1798444800000,
+  "lastConfirmedAt": 1798444800000,
+  "confirmations": [],
+  "history": []
+}

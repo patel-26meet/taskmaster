@@ -1,0 +1,21 @@
+{
+  "slug": "rule-comments",
+  "kind": "rule",
+  "term": "comments",
+  "aliases": [],
+  "names": [],
+  "meaning": "Code comments are at most three lines and never restate the code.",
+  "not": null,
+  "examples": [],
+  "detail": null,
+  "scope": [
+    "*"
+  ],
+  "related": [],
+  "sources": [],
+  "priority": 0,
+  "status": "active",
+  "createdAt": 1798416000000,
+  "updatedAt": 1798416000000,
+  "updatedBy": "example"
+}

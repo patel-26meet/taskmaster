@@ -1,0 +1,13 @@
+{
+  "slug": "old-term",
+  "term": "old term",
+  "meaning": "Retired meaning that must never show.",
+  "status": "retired",
+  "scope": [
+    "*"
+  ],
+  "kind": "term",
+  "createdAt": 1000,
+  "updatedAt": 1000,
+  "updatedBy": "fixture"
+}

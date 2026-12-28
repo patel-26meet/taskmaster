@@ -1,0 +1,5 @@
+# Meet's vocabulary (taskmaster glossary, 0 entries for the workspace root)
+Meet owns these. Use the words as defined; propose a new one with `node /Users/meet/workspace/meet-taskmaster/server/bin/taskmaster.js vocab propose`.
+
+## Knowledge base
+Only a hint.

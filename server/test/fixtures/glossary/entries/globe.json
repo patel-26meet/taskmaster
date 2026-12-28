@@ -1,0 +1,14 @@
+{
+  "slug": "globe",
+  "priority": 2,
+  "term": "globe",
+  "meaning": "The Globe customer pipeline.",
+  "scope": [
+    "Backend/pipelines"
+  ],
+  "kind": "term",
+  "status": "active",
+  "createdAt": 1000,
+  "updatedAt": 1000,
+  "updatedBy": "fixture"
+}

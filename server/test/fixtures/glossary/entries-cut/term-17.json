@@ -1,0 +1,14 @@
+{
+  "slug": "term-17",
+  "term": "term 17",
+  "meaning": "Long meaning of the term 17. Long meaning of the term 17. Long meaning of the term 17. Long meaning of the term 17. Long meaning of the term 17. Long meaning of the term 17. Long meaning of the term 17. Long meaning of the term 17. Long meaning of the term 17. Long meaning of the term 17. ",
+  "priority": 2,
+  "kind": "term",
+  "scope": [
+    "workspace"
+  ],
+  "status": "active",
+  "createdAt": 1000,
+  "updatedAt": 1000,
+  "updatedBy": "fixture"
+}

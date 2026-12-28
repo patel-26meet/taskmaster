@@ -1,0 +1,8 @@
+{
+  "state": "idle",
+  "detail": "top-level state.json, not a job",
+  "name": "Top-level state.json",
+  "sessionId": "00000000-0000-4000-8000-00000000000a",
+  "cwd": "/Users/meet/workspace/demo-app",
+  "updatedAt": 1790239000000
+}

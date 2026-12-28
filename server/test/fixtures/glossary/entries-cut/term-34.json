@@ -1,0 +1,14 @@
+{
+  "slug": "term-34",
+  "term": "term 34",
+  "meaning": "Long meaning of the term 34. Long meaning of the term 34. Long meaning of the term 34. Long meaning of the term 34. Long meaning of the term 34. Long meaning of the term 34. Long meaning of the term 34. Long meaning of the term 34. Long meaning of the term 34. Long meaning of the term 34. ",
+  "priority": 2,
+  "kind": "term",
+  "scope": [
+    "workspace"
+  ],
+  "status": "active",
+  "createdAt": 1000,
+  "updatedAt": 1000,
+  "updatedBy": "fixture"
+}

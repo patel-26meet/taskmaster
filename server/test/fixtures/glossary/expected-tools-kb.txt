@@ -1,0 +1,18 @@
+# Meet's vocabulary (taskmaster glossary, 8 entries for tools)
+Meet owns these. Use the words as defined; propose a new one with `node /Users/meet/workspace/meet-taskmaster/server/bin/taskmaster.js vocab propose`.
+
+## Standing rules
+- Never guess a path or a command; look it up or ask Meet.
+
+## Terms
+- **QC**: Quality check of a delivered batch. e.g. "run QC on the batch" → start the quality check job for that batch (more: taskmaster vocab get qc)
+- **club-together** (club together, clubbing): Merge small tasks into one request. Not: a git merge e.g. "club these three" → merge the three tasks into one request
+- **gate** = checkpoint in Backend/pipelines, = guard in Frontend/web: A step that blocks a release until it passes.
+- **lane** = lane in Backend, = track in Backend/pipelines, = rail in Frontend/web (route): A path work travels along.
+- **🎉 launch**: A release day 🎉 for a customer.
+- **padded**: A padded entry.
+- **taskmaster**: The local board for Claude Code sessions.
+
+## Knowledge base
+2 notes may apply here; search with `taskmaster kb search`.
+Titles: deploy gotcha, replica count.

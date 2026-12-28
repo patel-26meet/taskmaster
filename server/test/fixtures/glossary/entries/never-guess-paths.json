@@ -1,0 +1,13 @@
+{
+  "slug": "never-guess-paths",
+  "kind": "rule",
+  "term": "Never guess paths",
+  "meaning": "Never guess a path or a command; look it up or ask Meet.",
+  "scope": [
+    "*"
+  ],
+  "status": "active",
+  "createdAt": 1000,
+  "updatedAt": 1000,
+  "updatedBy": "fixture"
+}

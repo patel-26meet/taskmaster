@@ -1,0 +1,31 @@
+{
+  "model": "jev-latest",
+  "state": {
+    "repo": "Backend/storefront-server",
+    "prompt": "why can he not find a task for the new stage",
+    "glossary": {
+      "find": {
+        "term": "find",
+        "aliases": ["find task"],
+        "meaning": "The v2 find-task API: claims the next open task.",
+        "not": "Not a search.",
+        "example": { "say": "why can he not find a task", "infer": "trace the v2 find path" }
+      },
+      "stage": {
+        "term": "stage",
+        "aliases": [],
+        "meaning": "One step of a queue's workflow."
+      }
+    }
+  },
+  "questions": {
+    "find": {
+      "type": "noul",
+      "instructions": "Would an assistant answering `prompt` need Meet's definition of the glossary term `glossary.find` to understand or act on the prompt correctly (the prompt uses the word, an alias, or refers to the concept without naming it)?"
+    },
+    "stage": {
+      "type": "noul",
+      "instructions": "Would an assistant answering `prompt` need Meet's definition of the glossary term `glossary.stage` to understand or act on the prompt correctly (the prompt uses the word, an alias, or refers to the concept without naming it)?"
+    }
+  }
+}

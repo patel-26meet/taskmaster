@@ -1,0 +1,14 @@
+{
+  "slug": "term-00",
+  "term": "term 00",
+  "meaning": "Long meaning of the term 0. Long meaning of the term 0. Long meaning of the term 0. Long meaning of the term 0. Long meaning of the term 0. Long meaning of the term 0. Long meaning of the term 0. Long meaning of the term 0. Long meaning of the term 0. Long meaning of the term 0. ",
+  "priority": 2,
+  "kind": "term",
+  "scope": [
+    "workspace"
+  ],
+  "status": "active",
+  "createdAt": 1000,
+  "updatedAt": 1000,
+  "updatedBy": "fixture"
+}

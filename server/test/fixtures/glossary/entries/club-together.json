@@ -1,0 +1,25 @@
+{
+  "slug": "club-together",
+  "priority": 2,
+  "term": "club-together",
+  "aliases": [
+    "club together",
+    "clubbing"
+  ],
+  "meaning": "Merge small tasks into one request.",
+  "not": "a git merge",
+  "scope": [
+    "workspace"
+  ],
+  "kind": "term",
+  "status": "active",
+  "createdAt": 1000,
+  "updatedAt": 1000,
+  "updatedBy": "fixture",
+  "examples": [
+    {
+      "say": "club these three",
+      "infer": "merge the three tasks into one request"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "01K8M000000000000000000004",
+  "title": "Always pass the region flag",
+  "kind": "gotcha",
+  "when": {
+    "repos": [
+      "*"
+    ],
+    "moment": null
+  },
+  "body": "Every cloud command needs an explicit region flag.",
+  "why": "The default region in the shell profile is not the one the stacks live in.",
+  "verify": null,
+  "tags": [
+    "region",
+    "cloud"
+  ],
+  "status": "active",
+  "createdBy": {
+    "sessionId": "s-fixture",
+    "repo": null,
+    "agentType": null,
+    "model": null
+  },
+  "createdAt": 1798963200000,
+  "updatedAt": 1798963200000,
+  "lastConfirmedAt": 1798963200000,
+  "confirmations": [],
+  "history": []
+}

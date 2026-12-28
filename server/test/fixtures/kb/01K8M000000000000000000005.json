@@ -1,0 +1,30 @@
+{
+  "id": "01K8M000000000000000000005",
+  "title": "Old lambda layer path",
+  "kind": "gotcha",
+  "when": {
+    "repos": [
+      "Backend/pipelines"
+    ],
+    "moment": null
+  },
+  "body": "Layers used to live under the shared folder.",
+  "why": "The path moved and the old one now fails.",
+  "verify": null,
+  "tags": [
+    "lambda",
+    "layer"
+  ],
+  "status": "retired",
+  "createdBy": {
+    "sessionId": "s-fixture",
+    "repo": "Backend/pipelines",
+    "agentType": null,
+    "model": null
+  },
+  "createdAt": 1799136000000,
+  "updatedAt": 1799136000000,
+  "lastConfirmedAt": 1799136000000,
+  "confirmations": [],
+  "history": []
+}
